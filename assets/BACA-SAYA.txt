@@ -1,0 +1,20 @@
+Ganti foto dengan menimpa file di folder ini (nama file harus sama).
+
+Section 1 (Identity & Heritage):
+- identity-dancer-cutout.webp : penari, latar transparan (tinggi, tampil di depan bingkai)
+- identity-dancer-photo.webp  : foto penari kartu kecil (rasio 413:640)
+- identity-temple.webp        : siluet candi (PNG/WebP transparan, tampil di bingkai lengkung)
+Hero: file berawalan hero-. Jika file hilang, area akan menampilkan warna placeholder.
+
+Section 2 (Lima Materi), satu foto per kartu:
+- mat-01-rumah-gadang.webp (transparan, ditampilkan utuh)
+- mat-02-monas.webp  (foto tegak; otomatis dibuat duotone merah)
+- mat-03-laurel.webp (transparan; bintang di tengah = hero-star.webp)
+- mat-04-data.webp   (foto/ilustrasi, dipotong menyesuaikan kartu)
+- mat-05-hoaks.webp  (foto; otomatis dibuat duotone merah)
+
+Section 3 (Modul Interaktif) dan footer:
+- mod-fact.webp, mod-data.webp : gambar header modul Fact Check dan Data Ethics
+- Foto Culture Explorer & footer memakai file identity-*, mat-01, mat-02 di atas.
+- Isi kuis, skenario, dan daftar budaya ada di js/main.js: objek FACT, ETH, CULT, SILA, dan konstanta LOREM.
+  Semua teks contoh (lorem/soal contoh) tinggal diganti dengan materi kuliah.
